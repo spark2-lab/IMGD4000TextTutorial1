@@ -1,0 +1,38 @@
+# Build artifacts
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.vscode/
+
+# User-specific configuration files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+*.userprefs
+
+# Backup files
+*.log
+*.tlog
+*.db
+*.opendb
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Generated project files (regenerate via Right-click > Generate Visual Studio project files)
+*.xcodeproj
+*.vcxproj
+*.vcxproj.filters
+
+# Mac build files
+*.DS_Store
+
+# Unreal auto-generated folders
+Build/
+Script/
